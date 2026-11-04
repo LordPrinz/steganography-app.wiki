@@ -8,3 +8,4 @@
 - [0002 Bun built-ins over libraries](ADR-0002-Bun-built-ins-over-libraries)
 - [0003 Redis for ephemeral shared state](ADR-0003-Redis-for-ephemeral-shared-state)
 - [0004 Pixel kernels in C via bun:ffi](ADR-0004-Pixel-kernels-in-C-via-bunffi)
+- [0005 Stego codec interface](ADR-0005-Stego-codec-interface)

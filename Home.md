@@ -73,3 +73,4 @@ bun run dev            # api :4000, worker, web :3000
 | [0002](ADR-0002-Bun-built-ins-over-libraries) | Bun built-ins over libraries | accepted |
 | [0003](ADR-0003-Redis-for-ephemeral-shared-state) | Redis for ephemeral shared state | accepted |
 | [0004](ADR-0004-Pixel-kernels-in-C-via-bunffi) | Pixel kernels in C via bun:ffi | accepted |
+| [0005](ADR-0005-Stego-codec-interface) | Stego codec interface | accepted |
