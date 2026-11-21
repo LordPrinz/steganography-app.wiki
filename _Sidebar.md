@@ -11,3 +11,4 @@
 - [0005 Stego codec interface](ADR-0005-Stego-codec-interface)
 - [0006 Error correction as a method wrapper](ADR-0006-Error-correction-as-a-method-wrapper)
 - [0007 Koch–Zhao coefficient pair and strength](ADR-0007-Koch–Zhao-coefficient-pair-and-strength)
+- [0008 Haar DWT + QIM: band, level and step](ADR-0008-Haar-DWT-+-QIM-band,-level-and-step)

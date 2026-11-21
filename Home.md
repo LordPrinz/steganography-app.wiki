@@ -81,3 +81,4 @@ http://localhost:8080 instead (Caddy in front of Next sets the client IP; see `d
 | [0005](ADR-0005-Stego-codec-interface) | Stego codec interface | accepted |
 | [0006](ADR-0006-Error-correction-as-a-method-wrapper) | Error correction as a method wrapper | accepted |
 | [0007](ADR-0007-Koch–Zhao-coefficient-pair-and-strength) | Koch–Zhao coefficient pair and strength | accepted |
+| [0008](ADR-0008-Haar-DWT-+-QIM-band,-level-and-step) | Haar DWT + QIM: band, level and step | accepted |
