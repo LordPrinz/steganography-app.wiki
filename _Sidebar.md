@@ -13,3 +13,4 @@
 - [0007 Koch–Zhao coefficient pair and strength](ADR-0007-Koch–Zhao-coefficient-pair-and-strength)
 - [0008 Haar DWT + QIM: band, level and step](ADR-0008-Haar-DWT-+-QIM-band,-level-and-step)
 - [0009 Layered embedding: LSB, DCT and DWT in one image](ADR-0009-Layered-embedding-LSB,-DCT-and-DWT-in-one-image)
+- [0010 User steganography keys](ADR-0010-User-steganography-keys)
