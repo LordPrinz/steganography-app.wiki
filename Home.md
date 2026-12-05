@@ -99,3 +99,4 @@ keys in Redis.
 | [0008](ADR-0008-Haar-DWT-+-QIM-band,-level-and-step) | Haar DWT + QIM: band, level and step | accepted |
 | [0009](ADR-0009-Layered-embedding-LSB,-DCT-and-DWT-in-one-image) | Layered embedding: LSB, DCT and DWT in one image | accepted |
 | [0010](ADR-0010-User-steganography-keys) | User steganography keys | accepted |
+| [0011](ADR-0011-Deployment-on-a-VM-with-Compose-and-Caddy) | Deployment on a VM with Compose and Caddy | accepted |
