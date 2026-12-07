@@ -46,7 +46,7 @@ Requirements: Bun ≥ 1.4.4, Docker, a C compiler (Xcode command line tools, gcc
 
 ```bash
 bun install            # also installs the git hooks and builds the C kernels
-cp .env.example .env   # then set JWT_SECRET (openssl rand -base64 48) and HANDOFF_ENCRYPTION_KEY (openssl rand -base64 32)
+cp .env.example .env   # then set JWT_SECRET (openssl rand -base64 48), HANDOFF_ENCRYPTION_KEY and KEY_ENCRYPTION_KEY (each openssl rand -base64 32)
 bun run infra:up       # Postgres :5432, Redis :6379, RustFS S3 :9000 (console :9001/rustfs/console/), Caddy :8080
 bun run db:migrate
 bun run dev            # api :4000, worker, web :3000
@@ -98,5 +98,6 @@ keys in Redis.
 | [0007](ADR-0007-Koch–Zhao-coefficient-pair-and-strength) | Koch–Zhao coefficient pair and strength | accepted |
 | [0008](ADR-0008-Haar-DWT-+-QIM-band,-level-and-step) | Haar DWT + QIM: band, level and step | accepted |
 | [0009](ADR-0009-Layered-embedding-LSB,-DCT-and-DWT-in-one-image) | Layered embedding: LSB, DCT and DWT in one image | accepted |
-| [0010](ADR-0010-User-steganography-keys) | User steganography keys | accepted |
+| [0010](ADR-0010-User-steganography-keys) | User steganography keys | accepted; superseded in part by [ADR 12](0012-per-image-placement-keys.md) |
 | [0011](ADR-0011-Deployment-on-a-VM-with-Compose-and-Caddy) | Deployment on a VM with Compose and Caddy | accepted |
+| [0012](ADR-0012-Per-image-placement-keys-and-a-server-side-key-envelope) | Per-image placement keys and a server-side key envelope | accepted |

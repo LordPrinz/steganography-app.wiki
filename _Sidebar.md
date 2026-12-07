@@ -17,3 +17,4 @@
 - [0009 Layered embedding: LSB, DCT and DWT in one image](ADR-0009-Layered-embedding-LSB,-DCT-and-DWT-in-one-image)
 - [0010 User steganography keys](ADR-0010-User-steganography-keys)
 - [0011 Deployment on a VM with Compose and Caddy](ADR-0011-Deployment-on-a-VM-with-Compose-and-Caddy)
+- [0012 Per-image placement keys and a server-side key envelope](ADR-0012-Per-image-placement-keys-and-a-server-side-key-envelope)
