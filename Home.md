@@ -101,3 +101,4 @@ keys in Redis.
 | [0010](ADR-0010-User-steganography-keys) | User steganography keys | accepted; superseded in part by [ADR 12](0012-per-image-placement-keys.md) |
 | [0011](ADR-0011-Deployment-on-a-VM-with-Compose-and-Caddy) | Deployment on a VM with Compose and Caddy | accepted |
 | [0012](ADR-0012-Per-image-placement-keys-and-a-server-side-key-envelope) | Per-image placement keys and a server-side key envelope | accepted |
+| [0013](ADR-0013-Recipes-for-sharing-one-image) | Recipes for sharing one image | accepted |
